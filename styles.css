@@ -1,0 +1,224 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(30, 38%, 92%);
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.article-content{
+    width: 100%;
+    min-width: 576px;
+    max-width: 1440px;
+    background-color: #fff;
+     display: flex;
+}
+
+.Holds-text{
+   width: 30%;
+ margin: 10% 0 0 30px;
+}
+
+.image-container{
+    width: 50%;
+}
+
+.image-container img{
+    width: 100%;
+}
+
+.category{
+    color: hsl(228, 12%, 48%);
+    letter-spacing: 5px;
+}
+
+.page-header{
+    margin-top: 5%;
+    font-size: 30px;
+}
+
+.section-content p{
+    color:hsl(228, 12%, 48%) ;
+}
+
+.about-perfume{
+    margin-top: 10%;
+}
+
+.pricing-container{
+    display: flex;
+    justify-content: space-around;
+}
+
+.pricing-container h2{
+    color: hsl(158, 36%, 37%);
+    margin-top: 7%;
+}
+
+.pricing-container del{
+    margin-top: 10%;
+}
+
+button{
+    margin-top: 15%;
+    padding: 20px 30px;
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    background-color: hsl(158, 36%, 37%);
+    color: #fff;
+} */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(30, 38%, 92%);
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.main-content {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    justify-content: center;
+}
+
+.article-content {
+    width: 100%;
+    background-color: #fff;
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.image-container {
+    width: 50%;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.Holds-text {
+    width: 50%;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.category {
+    color: hsl(228, 12%, 48%);
+    letter-spacing: 5px;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.page-header h1 {
+    font-family: "Fraunces", serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1;
+    color: hsl(212, 21%, 14%);
+    margin-bottom: 14px;
+}
+
+.section-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.about-perfume {
+    color: hsl(228, 12%, 48%);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.pricing-container {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+    margin-bottom: 20px;
+}
+
+.pricing-container h2 {
+    color: hsl(158, 36%, 37%);
+    font-family: "Fraunces", serif;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.pricing-container del {
+    color: hsl(228, 12%, 48%);
+    font-size: 13px;
+    margin: 0;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: hsl(158, 36%, 37%);
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: hsl(158, 36%, 32%);
+}
+
+button i {
+    font-size: 16px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .article-content {
+        flex-direction: column;
+        max-width: 343px;
+    }
+    
+    .image-container,
+    .Holds-text {
+        width: 100%;
+    }
+    
+    .image-container {
+        height: 240px;
+    }
+}
